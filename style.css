@@ -1,0 +1,108 @@
+:root {
+  --bg: #0f172a;
+  --card: #111827;
+  --text: #e5e7eb;
+  --operator: #38bdf8;
+  --equal: #f472b6;
+  --clear: #ef4444;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow: hidden;
+}
+
+/* ===== Calculator Card ===== */
+.calculator {
+  width: 100%;
+  max-width: 380px;
+  background: linear-gradient(145deg, #1f2937, #111827);
+  border-radius: 32px;
+  padding: 25px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.8);
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* ===== Display ===== */
+.display {
+  background: #000;
+  color: var(--operator);
+  text-align: right;
+  padding: 25px;
+  border-radius: 20px;
+  font-size: 36px;
+  min-height: 80px;
+  overflow-x: auto;
+  margin-bottom: 25px;
+  box-shadow: inset 0 -4px 10px rgba(255,255,255,0.1);
+}
+
+/* ===== Buttons Grid ===== */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+/* ===== Buttons ===== */
+button {
+  padding: 20px;
+  font-size: 20px;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+  font-weight: 600;
+  background: var(--bg);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+}
+
+/* Hover gradient animation */
+button:hover {
+  transform: translateY(-4px) scale(1.05);
+  background: linear-gradient(135deg, #38bdf8, #f472b6);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+}
+
+/* Active effect */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Special Buttons */
+.operator {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+}
+
+.clear {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.equal {
+  background: linear-gradient(135deg, #f472b6, #ec4899);
+  grid-column: span 2;
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+  .display { font-size: 28px; padding: 20px; }
+  button { padding: 18px; font-size: 18px; }
+}
