@@ -3,6 +3,9 @@
 A simple calculator app built with **HTML, CSS, and JavaScript**.  
 This project helps people perform basic arithmetic operations like addition, subtraction, multiplication, and division.
 
+## Live Demo
+[Try Calculator App](https://venerable-parfait-edf364.netlify.app)
+
 ## Features
 
 - Add, subtract, multiply, and divide numbers
